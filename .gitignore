@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+secrets.toml
+
+# PodcastFactory Data
+/assets/voices/*
+!/assets/voices/.gitkeep
+/assets/music/*
+!/assets/music/.gitkeep
+/output/*
+!/output/.gitkeep
+/temp/*
+!/temp/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

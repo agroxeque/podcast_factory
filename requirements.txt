@@ -1,0 +1,8 @@
+TTS
+streamlit
+pydub
+scipy
+numpy
+pandas
+watchdog
+transformers==4.42.4
